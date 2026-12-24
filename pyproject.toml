@@ -11,7 +11,7 @@ lessons = "lessons.__main__:main"
 
 [dependency-groups]
 dev = [
-    "mypy==2.4.1",
+    "mypy==2.5.0",
     "pre-commit==4.7.0",
     "pyinstaller==6.22.3",
     "pytest==9.2.0",
@@ -19,7 +19,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["uv_build==0.13.15"]
+requires = ["uv_build==0.13.17"]
 build-backend = "uv_build"
 
 [tool.pytest.ini_options]
